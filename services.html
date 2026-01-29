@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background-color: #f4f7fb; color: #333; line-height: 1.7; }
+
+.site-nav{position:sticky;top:0;background:linear-gradient(135deg,rgba(255, 255, 255, 0.96),rgba(79, 140, 190, 0.96));backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(11,34,70,0.08);z-index:999;border-bottom:1px solid rgba(26,77,183,0.06)}
+.site-nav .nav-container{max-width:1200px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between}
+.site-nav .logo{color:#1a4db7;font-weight:800;text-decoration:none;font-size:20px;letter-spacing:-0.3px;transition:color 0.25s}
+.site-nav .logo:hover{color:#315fc3}
+.site-nav .nav-links{list-style:none;display:flex;gap:14px;margin:0;padding:0}
+.site-nav .nav-links a{color:#1a4db7;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:10px;transition:all 0.22s;font-size:15px}
+.site-nav .nav-links a:hover{background:linear-gradient(135deg,#1a4db7,#3b6fd1);color:#fcfcfc;transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,77,183,0.18)}
+@media (max-width:768px){.site-nav .nav-container{padding:10px 14px}.site-nav .nav-links{gap:8px}.site-nav .nav-links a{padding:7px 10px;font-size:13px}.site-nav .logo{font-size:17px}}
+
+.section { max-width: 1100px; margin: 60px auto; padding: 36px; background: linear-gradient(180deg,#d2e8ee,#c3f4f4); border-radius: 14px; box-shadow: 0 12px 30px rgba(20,40,80,0.06); transition: transform 0.32s, opacity 0.45s; opacity: 0; transform: translateY(22px); }
+.section.visible { opacity: 1; transform: translateY(0); }
+
+h1, h2 { color: #1a4db7; margin-bottom: 18px; }
+h1 { font-size: 36px; text-align: center; }
+h2 { font-size: 24px; margin-top: 28px; }
+
+p { font-size: 16px; margin-bottom: 18px; color: #4a5568; }
+
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 22px; align-items:start }
+.grid-3 .service-card { background: #ffffff; padding: 20px; border-radius: 12px; text-align: center; font-weight: 500; font-size: 16px; transition: transform 0.28s, box-shadow 0.28s; box-shadow: 0 6px 18px rgba(11,34,70,0.04); }
+.grid-3 .service-card:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(11,34,70,0.09); }
+
+.service-card .media { display:flex; align-items:center; justify-content:center; margin-bottom:14px }
+.service-card img { width: 280px; height: 180px; object-fit:cover; border-radius:10px; display:block }
+.service-card h3 { color: #1a4db7; margin: 8px 0; font-size:18px }
+.service-card p { font-size: 15px; color: #55606a; margin-bottom: 12px }
+
+.card-actions { display:flex; justify-content:center }
+.btn-primary{display:inline-block;background:linear-gradient(90deg,#393938,#3b6fd1);color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700;box-shadow:0 8px 22px rgba(26,77,183,0.16);transition:transform 0.18s}
+.btn-primary:hover{transform:translateY(-3px)}
+
+.cta{display:flex;justify-content:center;margin-top:28px}
+
+footer { text-align: center; font-size: 14px; color: #65707a; margin-top: 40px; }
+
+@media (max-width: 900px) { .grid-3 { grid-template-columns: 1fr; } .section { padding: 22px 16px; } .service-card img{width:100%;height:auto} }
+</style>
+
+</head>
+<body>
+
+<nav class="site-nav" aria-label="شريط التنقل الرئيسي">
+   <div class="nav-container">
+      <a class="logo" href="index.html">متجر الخدمات</a>
+      <ul class="nav-links">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="services.html">الخدمات</a></li>
+         <li><a href="about.html">من نحن</a></li>
+         <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+   </div>
+</nav>
+
+<div class="section visible">
+   <h1>مرحباً بكم في خدماتنا المميزة</h1>
+   <p>نقدم مجموعة شاملة من الخدمات الرقمية لتلبية احتياجات عملك.</p>
+
+   <div class="grid-3">
+      <div class="service-card">
+         <a href="websites.html"><img src="img/WEB0.jpg" alt="تصميم مواقع ويب"></a>
+         <h3>تصميم مواقع ويب</h3>
+         <p>نصمم لك موقعًا احترافيًا بمظهر عصري ومتجاوب.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Software Devel.html"><img src="img/تطوير البرمجيات.jpg" alt="تطوير البرمجيات"></a>
+         <h3>تطوير البرمجيات</h3>
+         <p>تطوير حلول برمجية مبتكرة وفعالة لعملك الرقمي.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Technical Consulting.html"><img src="img/astsharat.jpg" alt="إستشارات تقنية"></a>
+         <h3>إستشارات تقنية</h3>
+         <p>نقدم استشارات تقنية لضمان نجاح مشاريعك الرقمية.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Data Analysis.html"><img src="img/thlel.jpg" alt="تحليل البيانات"></a>
+         <h3>تحليل البيانات</h3>
+         <p>نقدم لك تحليلات بيانات دقيقة تساعدك في اتخاذ قرارات أفضل.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="ITS.html"><img src="img/halol.jpg" alt="حلول تكنولوجيا المعلومات"></a>
+         <h3>حلول تكنولوجيا المعلومات</h3>
+         <p>نقدم حلول تكنولوجية مبتكرة لجميع احتياجات أعمالك.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="applications.html"><img src="img/joal.jpg" alt="تصميم تطبيقات الجوال"></a>
+         <h3>تصميم تطبيقات الجوال</h3>
+         <p>نصمم تطبيقات مخصصة لأنظمة Android و iOS مع تصميم سهل الاستخدام.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Marketing strategy.html"><img src="img/tasweg.jpg" alt="استراتيجية التسويق"></a>
+         <h3>استراتيجية التسويق</h3>
+         <p>نضع لك استراتيجيات تسويقية متكاملة عبر الإنترنت.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Digital Marketing.html"><img src="img/midya.jpg" alt="التسويق الإلكتروني"></a>
+         <h3>التسويق الإلكتروني</h3>
+         <p>نساعدك في جذب العملاء من خلال استراتيجيات تسويقية مبتكرة.</p>
+      </div>
+
+      <div class="service-card">
+         <a href="Logo design.html"><img src="img/fotoshop.jpg" alt="تصميم شعارات"></a>
+         <h3>تصميم شعارات</h3>
+         <p>نصمم لك شعارًا احترافيًا يعكس هوية علامتك التجارية.</p>
+      </div>
+   </div>
+
+   <div class="cta">
+      <a class="btn-primary" href="contact.html">اطلب خدمة الآن</a>
+   </div>
+
+</div>
+
+<footer>إعدادالمهندسين/ احمد ستين - اكرم داوود</footer>
+
+<script>
+// Fade-in
+const sections = document.querySelectorAll('.section');
+const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1 });
+sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>

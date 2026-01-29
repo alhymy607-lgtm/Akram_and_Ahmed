@@ -1,0 +1,9 @@
+/* Shared navigation styles to unify site header
+.site-nav{position:sticky;top:0;background:linear-gradient(135deg,rgba(255,255,255,0.96),rgba(250,252,255,0.96));backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(11,34,70,0.08);z-index:999;border-bottom:1px solid rgba(26,77,183,0.06)}
+.site-nav .nav-container{max-width:1200px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between}
+.site-nav .logo{color:#1a4db7;font-weight:800;text-decoration:none;font-size:20px;letter-spacing:-0.3px;transition:color 0.25s}
+.site-nav .logo:hover{color:#315fc3}
+.site-nav .nav-links{list-style:none;display:flex;gap:14px;margin:0;padding:0}
+.site-nav .nav-links a{color:#1a4db7;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:10px;transition:all 0.22s;font-size:15px}
+.site-nav .nav-links a:hover{background:linear-gradient(135deg,#1a4db7,#3b6fd1);color:#fff;transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,77,183,0.18)}
+@media (max-width:768px){.site-nav .nav-container{padding:10px 14px}.site-nav .nav-links{gap:8px}.site-nav .nav-links a{padding:7px 10px;font-size:13px}.site-nav .logo{font-size:17px}} */

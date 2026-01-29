@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول</title>
+<link rel="stylesheet" href="nav.css">
+<style>
+/* ===== Reset & Base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #4171b4, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* ===== Login Box ===== */
+.login {
+  background-color: #fff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 50px rgba(0,0,0,0.3);
+}
+
+.login h1 {
+  margin-bottom: 30px;
+  color: #1a4db7;
+  font-size: 32px;
+}
+
+/* ===== Inputs ===== */
+.login input {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0 20px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.login input:focus {
+  border-color: #1a4db7;
+  box-shadow: 0 0 0 3px rgba(26,77,183,0.2);
+  outline: none;
+}
+
+/* ===== Buttons ===== */
+.login button {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#btn-login {
+  background: linear-gradient(135deg, #1a4db7, #3b6fd1);
+  color: #fff;
+}
+
+#btn-create {
+  background: #cddcff;
+  color: #1a4db7;
+}
+
+#btn-create:hover {
+  background: #b0c4f7;
+}
+
+.login a {
+  text-decoration: none;
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="login">
+  <h1>تسجيل الدخول</h1>
+  <input type="text" id="username" placeholder="ادخل اسم المستخدم" required>
+  <input type="password" id="password" placeholder="ادخل كلمة المرور" required>
+  <button id="btn-login">تسجيل الدخول</button>
+  <button id="btn-create">انشاء حساب</button>
+</div>
+
+<script>
+document.getElementById('btn-login').addEventListener('click', function(){
+    const username = document.getElementById('username');
+    const password = document.getElementById('password');
+
+    // منع الدخول إذا كانت الحقول فارغة
+    if(username.value.trim() === '' || password.value.trim() === '') {
+        alert('يرجى ملء جميع الحقول المطلوبة قبل الدخول!');
+        return; // يمنع الانتقال
+    }
+
+    window.location.href = 'services.html';
+});
+
+document.getElementById('btn-create').addEventListener('click', function(){
+    window.location.href = 'creet.html';
+});
+</script>
+
+</body>
+</html>

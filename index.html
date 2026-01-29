@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="nav.css">
+    <style>
+        /* ===== Reset & Base ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body, html {
+            height: 100%;
+            overflow-x: hidden;
+        }
+
+        /* ===== Hero Background Video ===== */
+        .hero-background {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .hero-background video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -2;
+            transform: translate(-50%, -50%);
+            filter: brightness(0.6);
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(to bottom right, rgba(26,77,183,0.5), rgba(59,111,209,0.5));
+            z-index: -1;
+        }
+
+        /* ===== Content Box ===== */
+        .services-preview {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 700px;
+            text-align: center;
+            background: rgba(255,255,255,0.95);
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .services-preview:hover {
+            transform: translate(-50%, -50%) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+        }
+
+        .services-preview h1 {
+            font-size: 48px;
+            color: #1a4db7;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .services-preview p {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .services-preview a p {
+            display: inline-block;
+            padding: 15px 35px;
+            margin-top: 20px;
+            background: linear-gradient(135deg, #1a4db7, #3b6fd1);
+            color: #fff;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .services-preview a p:hover {
+            background: linear-gradient(135deg, #3b6fd1, #1a4db7);
+            transform: scale(1.05);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 900px) {
+            .services-preview {
+                padding: 30px 20px;
+            }
+
+            .services-preview h1 {
+                font-size: 36px;
+            }
+
+            .services-preview p {
+                font-size: 18px;
+            }
+
+            .services-preview a p {
+                font-size: 16px;
+                padding: 12px 25px;
+            }
+        }
+        /* ===== Top Navigation ===== */
+        .site-nav{position:sticky;top:0;background:linear-gradient(135deg,rgba(255,255,255,0.95),rgba(248,250,255,0.95));backdrop-filter:blur(10px);box-shadow:0 8px 32px rgba(0,0,0,0.1);z-index:999;border-bottom:1px solid rgba(26,77,183,0.1)}
+        .site-nav .nav-container{max-width:1200px;margin:0 auto;padding:15px 25px;display:flex;align-items:center;justify-content:space-between}
+        .site-nav .logo{color:#1a4db7;font-weight:900;text-decoration:none;font-size:22px;letter-spacing:-0.5px;transition:color 0.3s}
+        .site-nav .logo:hover{color:#3b6fd1}
+        .site-nav .nav-links{list-style:none;display:flex;gap:20px;margin:0;padding:0}
+        .site-nav .nav-links a{color:#1a4db7;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:12px;transition:all 0.3s;font-size:16px}
+        .site-nav .nav-links a:hover{background:linear-gradient(135deg,#1a4db7,#3b6fd1);color:#fff;transform:translateY(-2px);box-shadow:0 6px 20px rgba(26,77,183,0.3)}
+        @media (max-width:768px){.site-nav .nav-container{padding:12px 15px}.site-nav .nav-links{gap:10px}.site-nav .nav-links a{padding:8px 12px;font-size:14px}.site-nav .logo{font-size:18px}}
+    </style>
+</head>
+<body>
+
+<div class="hero-background">
+
+<!-- <nav class="site-nav" aria-label="شريط التنقل الرئيسي"> -->
+    <!-- <div class="nav-container"> -->
+        <!-- <a class="logo" href="indx.html">متجر الخدمات</a> -->
+        <!-- <ul class="nav-links"> -->
+            <!-- <li><a href="indx.html">الرئيسية</a></li> -->
+            <!-- <li><a href="services.html">الخدمات</a></li> -->
+            <!-- <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </div> -->
+<!-- </nav> -->
+    <video autoplay muted loop playsinline>
+        <source src="img/Pinterest.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+
+    <div class="services-preview">
+        <h1>مرحباً بك في متجر الخدمات الرقمية</h1>
+        <p>خدماتنا مبتكرة ومتطورة لتحسين وتطوير عملك الرقمي</p>
+        <p>قم بتسجيل الدخول لتتعرف على خدماتنا الرقمية</p>
+        <a href="log_in.html"><p>انقر هنا لتسجيل الدخول</p></a>
+    </div>
+</div>
+
+</body>
+</html>
